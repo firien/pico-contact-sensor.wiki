@@ -1,0 +1,1 @@
+[enc28j60-h](https://github.com/firien/pico-contact-sensor/releases/tag/enc28j60-h) tag has code for [Olimex ENC28J60-H](https://www.digikey.com/en/products/detail/olimex-ltd/ENC28J60-H/3471433) on `SPI0` bus? on `GP16`-`GP19`. The contact sensor is on `GP11`
