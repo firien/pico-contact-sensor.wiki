@@ -12,4 +12,4 @@ Use the 24V that is blasted out of EdgeRouter X SFP to power [Raspberry Pi Pico]
 ### Journey to fantasy land
 
 * [Pico & Rust](https://github.com/firien/pico-contact-sensor/wiki/Pico-&-Rust)
-* https://github.com/firien/pico-contact-sensor/wiki/enc28j60%E2%80%90h-tag
+* [ENC28J60-H](https://github.com/firien/pico-contact-sensor/wiki/enc28j60%E2%80%90h-tag)
