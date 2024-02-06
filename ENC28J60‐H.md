@@ -13,4 +13,4 @@ Previously I had been dragging `*uf2` files into the pico USB drive on the Mac, 
 
 Much to my shock and amazement, I had this splitting out a web page really quickly.
 
-On the [enc28j60-h](ttps://github.com/firien/pico-contact-sensor/releases/tag/enc28j60-h) tag I have the pico at `192.0.2.10` spitting out a json payload based on contact sensor.
+On the [enc28j60-h](https://github.com/firien/pico-contact-sensor/releases/tag/enc28j60-h) tag I have the pico at `192.0.2.10` spitting out a json payload based on contact sensor.
