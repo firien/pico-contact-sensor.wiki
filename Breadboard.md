@@ -1,6 +1,10 @@
 With the [Olimex ENC28J60-H](https://www.digikey.com/en/products/detail/olimex-ltd/ENC28J60-H/3471433) working, now it's time to wire up the [enc28j60-i-sp](https://www.digikey.com/en/products/detail/microchip-technology/enc28j60-i-sp/1680061). [tahull's](https://tahull.github.io) [enc28j60-breakout](https://tahull.github.io/projects/pcb/enc28j60-breakout.html#intro) was extremely helpful figuring out the wiring schematic (but in hindsight the olimex [schematic](https://www.olimex.com/Products/Modules/Ethernet/ENC28J60-H/resources/ENC28J60-sch.gif) was just as helpful)
 
 
+![image](https://github.com/firien/pico-contact-sensor/assets/58729/98c1b24c-bc56-4991-b2a2-9e45a0936308)
+
+
+
 [UA78M05IDCYR](https://www.digikey.com/en/products/detail/texas-instruments/UA78M05IDCYR/706596)
 # BOM
 
