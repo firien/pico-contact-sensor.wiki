@@ -2,8 +2,6 @@ With the [Olimex ENC28J60-H](https://www.digikey.com/en/products/detail/olimex-l
 
 ![image](https://github.com/firien/pico-contact-sensor/assets/58729/c3844dfa-e589-4c2f-b21e-53e30abba892)
 
-
-[UA78M05IDCYR](https://www.digikey.com/en/products/detail/texas-instruments/UA78M05IDCYR/706596)
 # BOM
 
 |Tag|Qty|Value|Part|
@@ -12,6 +10,7 @@ With the [Olimex ENC28J60-H](https://www.digikey.com/en/products/detail/olimex-l
 |R3|1|2.32kΩ|[MFR-25FBF52-2K32](https://www.digikey.com/en/products/detail/yageo/MFR-25FBF52-2K32/13082)|
 |R4-7|4|49.9Ω|[RNF14FTD49R9](https://www.digikey.com/en/products/detail/stackpole-electronics-inc/RNF14FTD49R9/1682301)|
 |J1|1||[0826-1L1T-57-F](https://www.digikey.com/en/products/detail/bel-fuse-inc/0826-1L1T-57-F/2107996)|
+|J2|||Pinouts 21-40 on Pi Pico|
 |J3|1||[VR05S05](https://www.digikey.com/en/products/detail/xp-power/VR05S05/13147728)|
 |U1|1||[ENC28J60-I/SP](https://www.digikey.com/en/products/detail/microchip-technology/ENC28J60-I-SP/1680061)|
 |C1|1|10µF|[C324C106K3R5TA](https://www.digikey.com/en/products/detail/kemet/C324C106K3R5TA/6562361)|
@@ -21,3 +20,6 @@ With the [Olimex ENC28J60-H](https://www.digikey.com/en/products/detail/olimex-l
 |C7|1|10µF|[ESL106M050AC3AA](https://www.digikey.com/en/products/detail/kemet/ESL106M050AC3AA/13176209)|
 |Y1|1|25MHz|[ABL-25.000MHZ-B2F](https://www.digikey.com/en/products/detail/abracon-llc/ABL-25-000MHZ-B2F/675245)|
 |FB1|1||[B-1](https://www.digikey.com/en/products/detail/kemet/B-1/10442415)|
+
+
+I originally tried using [UA78M05IDCYR](https://www.digikey.com/en/products/detail/texas-instruments/UA78M05IDCYR/706596) to go from `24V` -> `5V`, but the leads very quickly melted off, so I went with [VR05S05](https://www.digikey.com/en/products/detail/xp-power/VR05S05/13147728).
