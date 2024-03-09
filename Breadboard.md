@@ -10,15 +10,16 @@ With the [Olimex ENC28J60-H](https://www.digikey.com/en/products/detail/olimex-l
 
 |Tag|Qty|Value|Part|
 |---|---|---|---|
-|R6-9|4|49.9Ω|[RNF14FTD49R9](https://www.digikey.com/en/products/detail/stackpole-electronics-inc/RNF14FTD49R9/1682301)|
-|R5|1|2.32kΩ|[MFR-25FBF52-2K32](https://www.digikey.com/en/products/detail/yageo/MFR-25FBF52-2K32/13082)|
-||1||[0826-1L1T-57-F](https://www.digikey.com/en/products/detail/bel-fuse-inc/0826-1L1T-57-F/2107996)|
-||1||[ENC28J60-I/SP](https://www.digikey.com/en/products/detail/microchip-technology/ENC28J60-I-SP/1680061)|
-|C3|1|10µF|[C324C106K3R5TA](https://www.digikey.com/en/products/detail/kemet/C324C106K3R5TA/6562361)|
-|Q1|1|25MHz|[ABL-25.000MHZ-B2F](https://www.digikey.com/en/products/detail/abracon-llc/ABL-25-000MHZ-B2F/675245)|
-|C1&2|2|25pF|[S250K25SL0N63L6R](https://www.digikey.com/en/products/detail/vishay-beyschlag-draloric-bc-components/S250K25SL0N63L6R/2832737)|
+|R1-2|2|330Ω?||
+|R4-7|4|49.9Ω|[RNF14FTD49R9](https://www.digikey.com/en/products/detail/stackpole-electronics-inc/RNF14FTD49R9/1682301)|
+|R3|1|2.32kΩ|[MFR-25FBF52-2K32](https://www.digikey.com/en/products/detail/yageo/MFR-25FBF52-2K32/13082)|
+|J1|1||[0826-1L1T-57-F](https://www.digikey.com/en/products/detail/bel-fuse-inc/0826-1L1T-57-F/2107996)|
+|U1|1||[ENC28J60-I/SP](https://www.digikey.com/en/products/detail/microchip-technology/ENC28J60-I-SP/1680061)|
+|C1|1|10µF|[C324C106K3R5TA](https://www.digikey.com/en/products/detail/kemet/C324C106K3R5TA/6562361)|
+|Y1|1|25MHz|[ABL-25.000MHZ-B2F](https://www.digikey.com/en/products/detail/abracon-llc/ABL-25-000MHZ-B2F/675245)|
+|C2&3|2|25pF|[S250K25SL0N63L6R](https://www.digikey.com/en/products/detail/vishay-beyschlag-draloric-bc-components/S250K25SL0N63L6R/2832737)|
 |C5-8|4|0.1µF|[C320C104K5R5TA7317](https://www.digikey.com/en/products/detail/kemet/C320C104K5R5TA7317/6562447)|
-||1||[B-1](https://www.digikey.com/en/products/detail/kemet/B-1/10442415)|
-||1||[VR05S05](https://www.digikey.com/en/products/detail/xp-power/VR05S05/13147728)|
-||1|10µF|[ESL106M050AC3AA](https://www.digikey.com/en/products/detail/kemet/ESL106M050AC3AA/13176209)|
-||1|22µF|[ESW226M010AC3AA](https://www.digikey.com/en/products/detail/kemet/ESW226M010AC3AA/13176601)|
+|FB1|1||[B-1](https://www.digikey.com/en/products/detail/kemet/B-1/10442415)|
+|J3|1||[VR05S05](https://www.digikey.com/en/products/detail/xp-power/VR05S05/13147728)|
+|C6|1|22µF|[ESW226M010AC3AA](https://www.digikey.com/en/products/detail/kemet/ESW226M010AC3AA/13176601)|
+|C7|1|10µF|[ESL106M050AC3AA](https://www.digikey.com/en/products/detail/kemet/ESL106M050AC3AA/13176209)|
